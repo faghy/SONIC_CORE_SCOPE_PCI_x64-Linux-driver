@@ -1,6 +1,6 @@
 # Creamware / Sonic Core "SC" DSP file format (.dsp / .ol / .21k)
 
-Tool: `/home/faghy/puksar2/tools/sc_decode.py` (Python 3, stdlib only).
+Tool: `tools/sc_decode.py` (Python 3, stdlib only).
 
 ```
 sc_decode.py in.dsp out.bin            # decoded file; magic rewritten to 0x521c, key zeroed

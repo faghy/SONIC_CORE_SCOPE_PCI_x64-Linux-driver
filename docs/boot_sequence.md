@@ -5,7 +5,7 @@
 
 # Pulsar II bring-up as done by SCOPE userspace (Sim2k.dll) — reverse-engineering notes
 
-Source: Ghidra decompilation `/home/faghy/puksar2/decompiled/Sim2k.dll.c` (32-bit, image base
+Source: Ghidra decompilation `decompiled/Sim2k.dll.c` (local, not in the repository) (32-bit, image base
 0x10c00000 as Ghidra loaded it), cross-checked with `objdump -d` of
 `scope_full/app/App/Bin/Sim2k.dll` where Ghidra dropped varargs, and with
 `decompiled/scScope.sys.c` for the kernel side of each IOCTL.
