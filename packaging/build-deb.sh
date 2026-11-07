@@ -6,7 +6,7 @@ set -euo pipefail
 REPO=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)
 VERSION=$(cat "$REPO/packaging/VERSION")
 OUT=${1:-$REPO/dist}
-MAINT="$(git -C "$REPO" config user.name 2>/dev/null || echo snd-pulsar) <$(git -C "$REPO" config user.email 2>/dev/null || echo root@localhost)>"
+MAINT="${MAINT:-Serafino Christian <fag@faghy.it>}"
 ROOT=$(mktemp -d)
 trap 'rm -rf "$ROOT"' EXIT
 

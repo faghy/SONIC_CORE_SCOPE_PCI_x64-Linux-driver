@@ -15,7 +15,7 @@
 
 #include "pulsar.h"
 
-MODULE_AUTHOR("Faghy <christian.serafino@dueclic.com>");
+MODULE_AUTHOR("Serafino Christian <fag@faghy.it>");
 MODULE_DESCRIPTION(DRV_DESC);
 MODULE_LICENSE("GPL");
 

@@ -1,18 +1,18 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: snd-pulsar
-Upstream-Contact: Faghy <christian.serafino@dueclic.com>
+Upstream-Contact: Serafino Christian <fag@faghy.it>
 Source: https://github.com/faghy/SONIC_CORE_SCOPE_PCI_x64-Linux-driver
 Comment: Independent project, not affiliated with Sonic Core or Creamware.
  No Sonic Core files are included in this package: the user imports them from
  their own SCOPE installer with pulsar-import-dsp.
 
 Files: *
-Copyright: 2026 Faghy <christian.serafino@dueclic.com>
+Copyright: 2026 Serafino Christian <fag@faghy.it>
 License: GPL-2+
 
 Files: usr/lib/snd-pulsar/tools/sharc_dis.py
 Copyright: Ville Linde (MAME sharc_dasm.cpp)
-           2026 Faghy <christian.serafino@dueclic.com>
+           2026 Serafino Christian <fag@faghy.it>
 License: BSD-3-Clause
 
 License: GPL-2+
