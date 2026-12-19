@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 # Makefile for Creamware / Sonic Core Pulsar 2 Linux ALSA Driver
 
 obj-m += snd-pulsar.o

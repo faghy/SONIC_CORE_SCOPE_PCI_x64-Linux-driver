@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 /*
  * Creamware / Sonic Core Pulsar 2 mixer controls. Each control is a gain value of a DSP module
  * (LINVOL "Vol" sync input, 1.31 fraction, 2-word slot) described by the loader with

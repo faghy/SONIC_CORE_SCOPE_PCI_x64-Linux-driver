@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 /*
  * Creamware / Sonic Core Pulsar 2: host -> DSP messages through the command FIFO
  * (scScope.sys SendMsgBuf @0x18000f570, Sim2k sendMsg FUN_10c33140; docs/boot_sequence.md 3.6).

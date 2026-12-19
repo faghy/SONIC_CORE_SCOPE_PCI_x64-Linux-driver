@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 /*
  * Creamware / Sonic Core Pulsar 2 hwdep interface: BAR0 mmap + info ioctl,
  * used by the userspace DSP loader.

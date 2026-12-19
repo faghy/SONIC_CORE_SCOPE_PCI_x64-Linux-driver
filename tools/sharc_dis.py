@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: BSD-3-Clause
+# Python port: Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 # Decoding tables ported from MAME src/devices/cpu/sharc/sharc_dasm.cpp
 #   license:BSD-3-Clause, copyright-holders:Ville Linde
 #

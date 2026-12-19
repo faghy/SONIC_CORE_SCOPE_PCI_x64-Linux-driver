@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0-or-later */
+/* Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it> */
 /*
  * Linux ALSA Driver for Creamware / Sonic Core Pulsar 2 & Scope DSP Cards
  * Reverse engineered from scScope.sys (Windows x64 WDM driver).

@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 /*
  * Creamware / Sonic Core Pulsar 2 & Scope ALSA Core Driver
  *
@@ -15,7 +16,7 @@
 
 #include "pulsar.h"
 
-MODULE_AUTHOR("Serafino Christian <fag@faghy.it>");
+MODULE_AUTHOR("Serafino Christian (Faghy) <fag@faghy.it>");
 MODULE_DESCRIPTION(DRV_DESC);
 MODULE_LICENSE("GPL");
 

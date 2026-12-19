@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: GPL-2.0-or-later WITH Linux-syscall-note */
+/* Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it> */
 /*
  * Userspace interface of snd-pulsar's hwdep device (/dev/snd/hwC<n>D0).
  *

@@ -1,3 +1,4 @@
 #!/bin/sh
 # SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 exec python3 /usr/lib/snd-pulsar/tools/pulsar_scope.py "$@"

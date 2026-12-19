@@ -1,5 +1,6 @@
 #!/bin/bash
 # SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 # Install the Creamware / Sonic Core Pulsar II driver: kernel module (DKMS), boot service, tools, DSP files.
 #
 #   sudo ./install.sh [--dsp-from PATH]

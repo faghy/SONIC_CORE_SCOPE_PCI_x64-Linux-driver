@@ -1,5 +1,6 @@
 #!/bin/bash
 # SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 # Remove everything install.sh put in place (DSP files and /etc/default/snd-pulsar are kept unless --purge).
 set -uo pipefail
 [ "$(id -u)" = 0 ] || { echo "run as root (sudo or pkexec)"; exit 1; }

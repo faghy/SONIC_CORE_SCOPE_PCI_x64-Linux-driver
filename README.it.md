@@ -132,6 +132,8 @@ Altri comandi di `pulsar_test.sh` (tutti richiedono root):
 
 ## Licenza
 
+Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>.
+
 GPL-2.0-or-later (vedi [LICENSE](LICENSE)): driver kernel, strumenti e pacchetto. `tools/sharc_dis.py`
 deriva da MAME e resta BSD-3-Clause. I file DSP, i device e i preset di Sonic Core non fanno parte del progetto
 e restano sotto la loro licenza.

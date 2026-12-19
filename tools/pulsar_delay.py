@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 """
 pulsar_delay.py - SCOPE's "PC delay atoms" on Linux (docs/pc_delay.md).
 

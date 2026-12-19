@@ -1,12 +1,13 @@
 #!/bin/bash
 # SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 Serafino Christian (Faghy) <fag@faghy.it>
 # Build snd-pulsar_<version>_all.deb from this repository (no root needed).
 #   packaging/build-deb.sh [OUTDIR]
 set -euo pipefail
 REPO=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)
 VERSION=$(cat "$REPO/packaging/VERSION")
 OUT=${1:-$REPO/dist}
-MAINT="${MAINT:-Serafino Christian <fag@faghy.it>}"
+MAINT="${MAINT:-Serafino Christian (Faghy) <fag@faghy.it>}"
 ROOT=$(mktemp -d)
 trap 'rm -rf "$ROOT"' EXIT
 
